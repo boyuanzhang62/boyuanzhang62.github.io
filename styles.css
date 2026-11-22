@@ -229,6 +229,10 @@ h2 {
 .team-role { color: #2a4a5e; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
 .team-bio { color: #666; font-size: 16px; line-height: 1.7; }
 
+/* Lab photos: columns sized 16:9 so the 4:3 and 3:4 photos share one height */
+.lab-gallery { display: grid; grid-template-columns: 16fr 9fr; gap: 16px; }
+.lab-gallery img { display: block; width: 100%; height: auto; border-radius: 8px; }
+
 footer { text-align: center; padding: 40px 20px; color: #ccc; font-size: 14px; }
 
 @media (max-width: 700px) {
@@ -248,4 +252,5 @@ footer { text-align: center; padding: 40px 20px; color: #ccc; font-size: 14px; }
     .team-photo { width: 96px; height: 96px; }
     .team-info h3 { font-size: 20px; }
     .team-bio { font-size: 15px; }
+    .lab-gallery { grid-template-columns: 1fr; }
 }
